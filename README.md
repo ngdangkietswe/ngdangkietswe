@@ -1,3 +1,3 @@
-_**Our kindness may be the most persuasive argument for that which we believe.**_
+_**We must embrace pain and burn it as fuel for our journey.**_
 
-Gordon Hinckley
+Kenji Miyazawa
