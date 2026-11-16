@@ -1,3 +1,3 @@
-_**We must embrace pain and burn it as fuel for our journey.**_
+_**Technology made large populations possible; large populations now make technology indispensable.**_
 
-Kenji Miyazawa
+Joseph Wood Krutch
