@@ -1,3 +1,3 @@
-_**Technology made large populations possible; large populations now make technology indispensable.**_
+_**It is far better to be alone, than to be in bad company.**_
 
-Joseph Wood Krutch
+George Washington
