@@ -1,3 +1,3 @@
-_**It is far better to be alone, than to be in bad company.**_
+_**There is nothing on this earth more to be prized than true friendship.**_
 
-George Washington
+Thomas Aquinas
