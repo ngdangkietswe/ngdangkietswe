@@ -1,3 +1,3 @@
-_**There is nothing on this earth more to be prized than true friendship.**_
+_**The man who makes everything that leads to happiness depends upon himself, and not upon other men, has adopted the very best plan for living happily. This is the man of moderation, the man of manly character and of wisdom.**_
 
-Thomas Aquinas
+Plato
